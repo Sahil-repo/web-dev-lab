@@ -1,28 +1,28 @@
 # Web Development Laboratory
-**Course Code:** RU-100-01-00002-V2  
-**Name:** Sahil
+***Course Code:*** RU-100-01-00002-V2
+***Name:*** Sahil
 
 ## Practical 1: Personal Profile Webpage
 [Code](Web%20Project/practical1_profile.html)
 
-![Practical 1 output](Screenshot/p1.png.png)
+![Practical 1 output](Screenshot%20/p1.png.png)
 
 ## Practical 2: Event Registration Page
 [Code](Web%20Project/practical2_registration.html)
 
-![Practical 2 output](Screenshot/p2.png.png)
+![Practical 2 output](Screenshot%20/p2.png.png)
 
 ## Practical 3: Student Information Card
 [Code](Web%20Project/practical3_student_card.html)
 
-![Practical 3 output](Screenshot/p3.png.png)
+![Practical 3 output](Screenshot%20/p3.png.png)
 
 ## Practical 4: Simple Calculator
 [Code](Web%20Project/practical4_calculator.html)
 
-![Practical 4 output](Screenshot/p4.png.png)
+![Practical 4 output](Screenshot%20/p4.png.png)
 
 ## Practical 5: Portfolio Website
-[Live Website](https://sahil-repo.github.io/web-dev-lab/Web%20Project/) | [Code](Web%20Project/index.html)
+[Live Website](https://github.io) | [Code](Web%20Project/index.html)
 
-![Practical 5 output](Screenshot/p5.png.png)
+![Practical 5 output](Screenshot%20/p5.png.png)
