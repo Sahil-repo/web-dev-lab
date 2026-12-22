@@ -5,7 +5,7 @@
 ## Practical 1: Personal Profile Webpage
 [Code](Web%20Project/practical1_profile.html)
 
-![Practical 1 output](Screenshot%20/p1.png.png)
+![Practical 1 output](Screenshot/p1.png)
 
 ## Practical 2: Event Registration Page
 [Code](Web%20Project/practical2_registration.html)
